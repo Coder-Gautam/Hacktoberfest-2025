@@ -1,0 +1,156 @@
+import random
+
+# A collection of real-world business growth ideas compiled from expert sources
+business_ideas = [
+    {
+        "title": "Hire the Right People",
+        "description": "Focus on recruiting exceptional talent with competitive compensation and a positive work environment to boost productivity and innovation.",
+        "source": "Bank of America"
+    },
+    {
+        "title": "Reduce Business Risk",
+        "description": "Protect your business through adequate insurance, intellectual property safeguards, and diversifying revenue streams to minimize vulnerabilities.",
+        "source": "Bank of America"
+    },
+    {
+        "title": "Build a Sales Funnel",
+        "description": "Create a structured process to attract leads via marketing and convert them into customers through personalized incentives and follow-ups.",
+        "source": "Bank of America"
+    },
+    {
+        "title": "Enhance Customer Experience",
+        "description": "Gather feedback, personalize interactions, and provide exceptional service to foster loyalty and encourage referrals.",
+        "source": "Bank of America"
+    },
+    {
+        "title": "Extend to New Markets",
+        "description": "Research and enter aligned markets by evaluating demand, competition, and costs to unlock new customer bases.",
+        "source": "Bank of America"
+    },
+    {
+        "title": "Expand Customer Reach",
+        "description": "Leverage digital marketing, SEO, social media, and partnerships to broaden your audience and diversify revenue.",
+        "source": "Bank of America"
+    },
+    {
+        "title": "Analyze Competitors",
+        "description": "Study rivals' offerings, reviews, and strategies via their online presence and direct observation to refine your positioning.",
+        "source": "Bank of America"
+    },
+    {
+        "title": "Network at Events",
+        "description": "Attend or host virtual and in-person events to connect with potential customers, partners, and collaborators.",
+        "source": "Bank of America"
+    },
+    {
+        "title": "Adopt Sustainability Practices",
+        "description": "Implement ethical and eco-friendly initiatives like community sponsorships to build loyalty and differentiate your brand.",
+        "source": "Bank of America"
+    },
+    {
+        "title": "Invest in Business Systems",
+        "description": "Adopt tools like CRM and accounting software to streamline operations, improve efficiency, and support scaling.",
+        "source": "Bank of America"
+    },
+    {
+        "title": "Strategic Planning with SMART Goals",
+        "description": "Develop a growth playbook using Specific, Measurable, Achievable, Relevant, and Time-bound goals for focused progress.",
+        "source": "Bank of America"
+    },
+    {
+        "title": "Embrace Digital Transformation",
+        "description": "Integrate advanced technologies across operations to enhance decision-making, customer engagement, and overall efficiency.",
+        "source": "University of Kansas"
+    },
+    {
+        "title": "Customer-Centric Innovation",
+        "description": "Actively incorporate customer feedback into product development to stay ahead of competitors and drive satisfaction.",
+        "source": "University of Kansas"
+    },
+    {
+        "title": "Form Strategic Partnerships",
+        "description": "Collaborate with complementary businesses to expand capabilities, reach new markets, and create mutual value.",
+        "source": "University of Kansas"
+    },
+    {
+        "title": "Data-Driven Decision Making",
+        "description": "Use analytics on collected data to identify trends, optimize costs, and inform growth opportunities.",
+        "source": "University of Kansas"
+    },
+    {
+        "title": "Adopt Agile Business Models",
+        "description": "Build flexibility to quickly adapt to market changes through experimentation and continuous improvement.",
+        "source": "University of Kansas"
+    },
+    {
+        "title": "Product or Service Diversification",
+        "description": "Introduce complementary offerings to reduce risk, enter new segments, and increase revenue streams.",
+        "source": "University of Kansas"
+    },
+    {
+        "title": "Strengthen Brand Positioning",
+        "description": "Communicate unique value propositions consistently to build trust, recognition, and customer loyalty.",
+        "source": "University of Kansas"
+    },
+    {
+        "title": "Pursue Franchising",
+        "description": "Scale by selling operational models to franchisees, generating royalties while expanding your footprint.",
+        "source": "The Hartford"
+    },
+    {
+        "title": "Global Expansion via Exporting",
+        "description": "Tap into international markets by exporting products, using trade agreements and fairs to reach new customers.",
+        "source": "The Hartford"
+    },
+    {
+        "title": "Implement Referral Marketing",
+        "description": "Reward existing customers for referrals to leverage word-of-mouth and grow your subscriber base organically.",
+        "source": "The Hartford"
+    },
+    {
+        "title": "Create Scalable Internal Systems",
+        "description": "Use software to automate and optimize processes, freeing up resources for growth without proportional cost increases.",
+        "source": "U.S. Chamber of Commerce"
+    },
+    {
+        "title": "Invest in Generative AI",
+        "description": "Leverage AI tools for strategic insights and client delivery, combining tech with human expertise for competitive edge.",
+        "source": "U.S. Chamber of Commerce"
+    },
+    {
+        "title": "Focus on Direct Outreach",
+        "description": "Proactively contact potential clients using insights from past leads to refine and expand your pipeline.",
+        "source": "U.S. Chamber of Commerce"
+    },
+    {
+        "title": "Expand Your Email Subscriber List",
+        "description": "Build and nurture an email list for personalized campaigns that reduce ad costs and boost loyalty.",
+        "source": "U.S. Chamber of Commerce"
+    }
+]
+
+def generate_growth_ideas(num_ideas=5, business_type=None):
+    """
+    Generate random real-world business growth ideas.
+    
+    Args:
+    num_ideas (int): Number of ideas to generate (default 5).
+    business_type (str): Optional filter by business type for tailored suggestions.
+                       If provided, ideas are selected randomly but you can extend for filtering.
+    """
+    if business_type:
+        print(f"Generating {num_ideas} growth ideas tailored for a {business_type} business:\n")
+    else:
+        print(f"Generating {num_ideas} real-world business growth ideas:\n")
+    
+    selected_ideas = random.sample(business_ideas, min(num_ideas, len(business_ideas)))
+    
+    for i, idea in enumerate(selected_ideas, 1):
+        print(f"{i}. **{idea['title']}**")
+        print(f"   {idea['description']}")
+        print(f"   *Source: {idea['source']}*\n")
+
+if __name__ == "__main__":
+    # Example usage: Run with default or customize
+    generate_growth_ideas(num_ideas=5)
+    # To tailor: generate_growth_ideas(num_ideas=3, business_type="tech startup")
